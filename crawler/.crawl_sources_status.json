@@ -2,91 +2,91 @@
   "citemusique": {
     "status": "success",
     "events_accepted": 3,
-    "events_rejected": 21,
-    "timestamp": "2026-11-02T19:03:41.788555+01:00"
+    "events_rejected": 19,
+    "timestamp": "2026-11-10T21:36:06.695121+01:00"
   },
   "klap": {
     "status": "success",
-    "events_accepted": 4,
+    "events_accepted": 0,
     "events_rejected": 21,
-    "timestamp": "2026-11-02T18:48:26.740604+01:00"
+    "timestamp": "2026-11-10T21:22:08.265184+01:00"
   },
   "lafriche": {
     "status": "success",
-    "events_accepted": 13,
+    "events_accepted": 5,
     "events_rejected": 14,
-    "timestamp": "2026-11-02T18:48:52.831765+01:00"
+    "timestamp": "2026-11-10T21:22:27.073724+01:00"
   },
   "agendaculturel": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T19:09:24.409877+01:00"
+    "timestamp": "2026-11-10T21:22:27.074098+01:00"
   },
   "shotgun": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T18:48:52.832548+01:00"
+    "timestamp": "2026-11-10T21:22:27.074405+01:00"
   },
   "journalzebuline": {
     "status": "success",
-    "events_accepted": 18,
-    "events_rejected": 3360,
-    "timestamp": "2026-11-02T19:00:52.420023+01:00"
+    "events_accepted": 16,
+    "events_rejected": 3385,
+    "timestamp": "2026-11-10T21:33:49.632156+01:00"
   },
   "cepacsilo": {
     "status": "success",
-    "events_accepted": 10,
-    "events_rejected": 73,
-    "timestamp": "2026-11-02T19:01:52.644619+01:00"
+    "events_accepted": 7,
+    "events_rejected": 74,
+    "timestamp": "2026-11-10T21:34:39.879306+01:00"
   },
   "lacriee": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T19:02:00.872714+01:00"
+    "timestamp": "2026-11-10T21:34:48.752064+01:00"
   },
   "loeuvre": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 1,
-    "timestamp": "2026-11-02T19:02:02.591760+01:00"
+    "timestamp": "2026-11-10T21:34:51.743442+01:00"
   },
   "videodrome2": {
     "status": "success",
-    "events_accepted": 27,
+    "events_accepted": 5,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T19:02:42.632759+01:00"
+    "timestamp": "2026-11-10T21:35:07.581785+01:00"
   },
   "lemakeda": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T19:02:43.838662+01:00"
+    "timestamp": "2026-11-10T21:35:08.858678+01:00"
   },
   "lezef": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T19:05:41.071252+01:00"
+    "timestamp": "2026-11-10T21:38:04.071491+01:00"
   },
   "espacejulien": {
     "status": "success",
-    "events_accepted": 7,
-    "events_rejected": 49,
-    "timestamp": "2026-11-02T19:06:39.498149+01:00"
+    "events_accepted": 6,
+    "events_rejected": 45,
+    "timestamp": "2026-11-10T21:38:59.183491+01:00"
   },
   "theatrejoliette": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T19:05:53.673123+01:00"
+    "timestamp": "2026-11-10T21:38:16.239448+01:00"
   },
   "ecrituresdureel": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-02T19:06:06.002587+01:00"
+    "timestamp": "2026-11-10T21:38:28.581596+01:00"
   }
 }
