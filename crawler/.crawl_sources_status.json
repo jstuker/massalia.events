@@ -1,92 +1,90 @@
 {
   "citemusique": {
     "status": "success",
-    "events_accepted": 3,
-    "events_rejected": 19,
-    "timestamp": "2026-11-10T21:36:06.695121+01:00"
+    "events_accepted": 2,
+    "events_rejected": 17,
+    "timestamp": "2026-12-03T17:02:23.092860+01:00"
   },
   "klap": {
     "status": "success",
-    "events_accepted": 0,
-    "events_rejected": 21,
-    "timestamp": "2026-11-10T21:22:08.265184+01:00"
+    "events_accepted": 4,
+    "events_rejected": 17,
+    "timestamp": "2026-12-03T16:46:11.354725+01:00"
   },
   "lafriche": {
     "status": "success",
-    "events_accepted": 5,
-    "events_rejected": 14,
-    "timestamp": "2026-11-10T21:22:27.073724+01:00"
+    "events_accepted": 9,
+    "events_rejected": 17,
+    "timestamp": "2026-12-03T16:46:33.349161+01:00"
   },
   "agendaculturel": {
-    "status": "success",
-    "events_accepted": 0,
-    "events_rejected": 0,
-    "timestamp": "2026-11-10T21:22:27.074098+01:00"
+    "status": "error",
+    "error": "BrowserType.launch: Executable doesn't exist at /Users/jstuker/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551 Looks like Playwright was just installed or updated.       \u2551\n\u2551 Please run the following command to download new browsers: \u2551\n\u2551                                                            \u2551\n\u2551     playwright install                                     \u2551\n\u2551                                                            \u2551\n\u2551 <3 Playwright Team                                         \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d",
+    "timestamp": "2026-12-03T16:46:34.706035+01:00"
   },
   "shotgun": {
-    "status": "success",
-    "events_accepted": 0,
-    "events_rejected": 0,
-    "timestamp": "2026-11-10T21:22:27.074405+01:00"
+    "status": "error",
+    "error": "It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.",
+    "timestamp": "2026-12-03T16:46:34.707144+01:00"
   },
   "journalzebuline": {
     "status": "success",
-    "events_accepted": 16,
-    "events_rejected": 3385,
-    "timestamp": "2026-11-10T21:33:49.632156+01:00"
+    "events_accepted": 17,
+    "events_rejected": 3453,
+    "timestamp": "2026-12-03T16:59:41.647178+01:00"
   },
   "cepacsilo": {
     "status": "success",
-    "events_accepted": 7,
-    "events_rejected": 74,
-    "timestamp": "2026-11-10T21:34:39.879306+01:00"
+    "events_accepted": 10,
+    "events_rejected": 86,
+    "timestamp": "2026-12-03T17:00:31.424368+01:00"
   },
   "lacriee": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-10T21:34:48.752064+01:00"
+    "timestamp": "2026-12-03T17:00:42.663542+01:00"
   },
   "loeuvre": {
     "status": "success",
     "events_accepted": 0,
-    "events_rejected": 1,
-    "timestamp": "2026-11-10T21:34:51.743442+01:00"
+    "events_rejected": 2,
+    "timestamp": "2026-12-03T17:00:44.328401+01:00"
   },
   "videodrome2": {
     "status": "success",
-    "events_accepted": 5,
+    "events_accepted": 29,
     "events_rejected": 0,
-    "timestamp": "2026-11-10T21:35:07.581785+01:00"
+    "timestamp": "2026-12-03T17:01:28.327787+01:00"
   },
   "lemakeda": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-10T21:35:08.858678+01:00"
+    "timestamp": "2026-12-03T17:01:29.688443+01:00"
   },
   "lezef": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-10T21:38:04.071491+01:00"
+    "timestamp": "2026-12-03T17:04:20.193996+01:00"
   },
   "espacejulien": {
     "status": "success",
-    "events_accepted": 6,
+    "events_accepted": 10,
     "events_rejected": 45,
-    "timestamp": "2026-11-10T21:38:59.183491+01:00"
+    "timestamp": "2026-12-03T17:05:21.248243+01:00"
   },
   "theatrejoliette": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-10T21:38:16.239448+01:00"
+    "timestamp": "2026-12-03T17:04:32.459540+01:00"
   },
   "ecrituresdureel": {
     "status": "success",
     "events_accepted": 0,
     "events_rejected": 0,
-    "timestamp": "2026-11-10T21:38:28.581596+01:00"
+    "timestamp": "2026-12-03T17:04:45.044165+01:00"
   }
 }
